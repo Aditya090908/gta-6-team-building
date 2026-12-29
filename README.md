@@ -14,8 +14,23 @@ These files use the Vodka 0.9.2 save layout. You need a compatible installation 
 4. To replace your autosave too, repeat with SARC0015. Otherwise keep your existing autosave.
 5. Open Story Mode and choose **Load Game > Manual 3 > Team Building**. If the save is missing or fails to load, close the game and launcher and restore your backup.
 
-Only the two save slots are included. The ZIP passed integrity checks and both save headers show 87.12%. Loading on a second installation has not been tested.
+The small Team Building ZIP includes just those two slots. The ZIP passed integrity checks and both save headers show 87.12%. Loading on a second installation has not been tested.
 
 SHA-256 for the ZIP
 
     41e6e702efb432a41580e5c2d4119030e49772428ce1827b101e1b2bd69d8c13
+
+## Full offline collection
+
+[Download the entire collection](https://github.com/Aditya090908/gta-6-team-building/archive/refs/heads/main.zip). Extract it to a writable folder before opening the tools. Back up your own saves and close the game before editing.
+
+- **Story-slots.zip** includes all four slots, from Swamped and Girls' Trip through Team Building. Restore only the slots you want.
+- **VI-BuckMe** includes the Missions, Garage, Characters and Wallet launchers and Python sources. Use Windows Python 3.13 with Tk installed in the default per-user location. The editors expect the default Vodka save layout and Manual 3. Check the slot path in Wallet/editor.py before editing.
+- **GTA VI Missions.cmd** opens 38 active checkpoints. For the other 197, choose View Trash, select the entries, choose Recover selected and return to the library. Restore original writes to Manual 3. These are 235 snapshots, including repeat missions.
+- **Installed-mods.zip** contains the installed Kerosene assets and preferences, ViceHook and its loader. The original Kerosene distribution with installation instructions and licenses is in VI-BuckMe. Use only with a compatible offline setup. Back up existing mods before replacing them. No game or runtime is included.
+
+## Credits
+
+Based on Save Garage by NotHGM (https://github.com/NotHGM/save-garage)
+
+[Original project support](https://savegarage.dev/support). The editors are unofficial modified versions, independently maintained. See Wallet/GarageSrc and Wallet/StatsSource for the GPLv3 license and additional notices. The four editor interfaces include added attribution and credits dated 2026-12-29.

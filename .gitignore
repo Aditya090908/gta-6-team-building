@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+VI-BuckMe/Wallet/Backups/
+VI-BuckMe/Wallet/Character backups/
+VI-BuckMe/Garage upgrade/
